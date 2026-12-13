@@ -15,14 +15,6 @@ public class Entry extends  DbObject{
     private String concept;
     private String image;
 
-    public Entry(int id, int category, Type type, PayMethod method, float amount) {
-        this.id = id;
-        this.category = category;
-        this.type = type;
-        this.payMethod = method;
-        this.amount = amount;
-    }
-
     public Entry(int id, int category, Type type, PayMethod method, float amount, String date, String concept, String image) {
         this.id = id;
         this.category = category;

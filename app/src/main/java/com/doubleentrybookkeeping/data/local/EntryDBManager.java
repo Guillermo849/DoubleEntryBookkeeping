@@ -86,14 +86,6 @@ public class EntryDBManager implements CategoryDeletedListener {
             e.printStackTrace();
         }
 
-        try (PrintWriter pW = new PrintWriter(new FileWriter(dbFile))) {
-            for (String line : lines) {
-                pW.println(line);
-            }
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-
         return entry;
     }
 
